@@ -11,15 +11,33 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.VeciLink">
+
+        <!-- ID de prueba de AdMob -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713" />
+
+        <activity android:name=".CreatePostActivity" />
+        <activity android:name=".SettingsActivity"/>
+        <activity android:name=".NotificationsActivity"/>
+        <activity android:name=".ProfileActivity"/>
+        <activity android:name=".ChatActivity"/>
+        <activity android:name=".PostActivity"/>
+        <activity android:name=".HomeActivity"/>
+        <activity android:name=".RegisterActivity"/>
         <activity
             android:name=".LoginActivity"
             android:exported="true">
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
-                <category android:name="android.intent.category.LAUNCHER" />
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
         </activity>
+
     </application>
 
 </manifest>
