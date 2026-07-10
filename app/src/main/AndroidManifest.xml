@@ -26,6 +26,9 @@
         <activity android:name=".HomeActivity"/>
         <activity android:name=".RegisterActivity"/>
         <activity
+            android:name=".ChatsActivity"
+            android:exported="false" />
+        <activity
             android:name=".LoginActivity"
             android:exported="true">
 

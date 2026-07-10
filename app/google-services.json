@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "825073679796",
+    "project_id": "vecilink-54602",
+    "storage_bucket": "vecilink-54602.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:825073679796:android:025fac6fdd7bda6f9d46e1",
+        "android_client_info": {
+          "package_name": "com.example.vecilink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQ697LOYr9cA5c69AlUc7ACy8WBekT3MU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
