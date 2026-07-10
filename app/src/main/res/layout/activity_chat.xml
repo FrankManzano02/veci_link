@@ -1,70 +1,261 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<LinearLayout
+<ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical">
+    android:background="?android:colorBackground">
 
-    <!-- Toolbar -->
-    <androidx.appcompat.widget.Toolbar
-        android:id="@+id/toolbarChat"
-        android:layout_width="match_parent"
-        android:layout_height="?attr/actionBarSize"
-        android:background="#1976D2"
-        app:title="Chat Vecinal"
-        app:titleTextColor="@android:color/white"/>
 
-    <!-- Nombre del vecino -->
-    <TextView
-        android:id="@+id/tvNombreVecino"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:padding="12dp"
-        android:text="Conversando con Juan Pérez"
-        android:textStyle="bold"
-        android:textSize="18sp"
-        android:background="#E3F2FD"/>
-
-    <!-- Mensajes -->
-    <ListView
-        android:id="@+id/listViewMensajes"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:padding="8dp"/>
-
-    <!-- Escribir mensaje -->
     <LinearLayout
+
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:padding="8dp">
+        android:orientation="vertical">
 
-        <EditText
-            android:id="@+id/etMensaje"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:hint="Escribe un mensaje..."
-            android:inputType="textMultiLine"/>
 
-        <Button
-            android:id="@+id/btnEnviar"
-            android:layout_width="wrap_content"
+
+        <!-- TOOLBAR -->
+
+        <androidx.appcompat.widget.Toolbar
+
+            android:id="@+id/toolbarChat"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="?attr/actionBarSize"
+
+            android:background="?attr/colorPrimary"
+
+            app:title="Chat Vecinal"
+
+            app:titleTextColor="@android:color/white"/>
+
+
+
+
+
+        <!-- USUARIO CHAT -->
+
+        <com.google.android.material.card.MaterialCardView
+
+            android:layout_width="match_parent"
+
             android:layout_height="wrap_content"
-            android:text="Enviar"
-            android:layout_marginStart="8dp"/>
+
+            android:layout_margin="16dp"
+
+            app:cardCornerRadius="16dp"
+
+            app:cardElevation="6dp">
+
+
+            <TextView
+
+                android:id="@+id/tvNombreVecino"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="wrap_content"
+
+                android:padding="20dp"
+
+                android:text="Conversando con vecino"
+
+                android:textSize="20sp"
+
+                android:textStyle="bold"
+
+                android:textColor="?android:textColorPrimary"
+
+                android:background="#E3F2FD"/>
+
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+
+
+
+
+
+
+        <!-- MENSAJES -->
+
+        <com.google.android.material.card.MaterialCardView
+
+
+            android:layout_width="match_parent"
+
+            android:layout_height="450dp"
+
+            android:layout_marginStart="16dp"
+
+            android:layout_marginEnd="16dp"
+
+            app:cardCornerRadius="16dp"
+
+            app:cardElevation="6dp">
+
+
+
+            <ListView
+
+                android:id="@+id/listViewMensajes"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="match_parent"
+
+                android:divider="@android:color/transparent"
+
+                android:dividerHeight="10dp"
+
+                android:padding="12dp"/>
+
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+
+
+
+
+
+
+
+        <!-- CAJA ENVIAR MENSAJE -->
+
+
+        <com.google.android.material.card.MaterialCardView
+
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+
+            android:layout_margin="16dp"
+
+
+            app:cardCornerRadius="16dp"
+
+            app:cardElevation="8dp">
+
+
+
+            <LinearLayout
+
+
+                android:layout_width="match_parent"
+
+                android:layout_height="wrap_content"
+
+                android:orientation="vertical"
+
+                android:padding="16dp">
+
+
+
+
+
+                <EditText
+
+                    android:id="@+id/etMensaje"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:minHeight="55dp"
+
+                    android:hint="Escribe un mensaje..."
+
+                    android:padding="12dp"
+
+                    android:inputType="textMultiLine"
+
+                    android:textColor="?android:textColorPrimary"
+
+                    android:textColorHint="?android:textColorSecondary"/>
+
+
+
+
+
+
+                <com.google.android.material.button.MaterialButton
+
+
+                    android:id="@+id/btnEnviar"
+
+
+                    android:layout_width="match_parent"
+
+
+                    android:layout_height="wrap_content"
+
+
+                    android:layout_marginTop="12dp"
+
+
+                    android:text="📨 Enviar mensaje"/>
+
+
+
+
+
+            </LinearLayout>
+
+
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+
+
+
+
+
+
+
+
+        <!-- VOLVER -->
+
+
+        <com.google.android.material.button.MaterialButton
+
+
+            android:id="@+id/btnVolverHome"
+
+
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+
+
+            android:layout_width="match_parent"
+
+
+            android:layout_height="wrap_content"
+
+
+            android:layout_marginStart="16dp"
+
+
+            android:layout_marginEnd="16dp"
+
+
+            android:layout_marginBottom="16dp"
+
+
+            android:text="🏠 Volver al inicio de VeciLink"/>
+
+
+
 
     </LinearLayout>
 
-    <!-- Volver -->
-    <Button
-        android:id="@+id/btnVolverHome"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Volver al inicio"
-        android:layout_margin="8dp"/>
 
-</LinearLayout>
+
+</ScrollView>
