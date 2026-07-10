@@ -1,78 +1,328 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F5F5F5">
+
+    android:background="?android:colorBackground">
+
 
     <LinearLayout
+
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+
         android:orientation="vertical"
-        android:padding="24dp">
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Crear Cuenta"
-            android:textSize="28sp"
-            android:textStyle="bold"
-            android:textColor="#1976D2"
-            android:layout_gravity="center"
-            android:layout_marginBottom="24dp"/>
+        android:paddingTop="50dp"
+        android:paddingBottom="30dp">
 
-        <EditText
-            android:id="@+id/etName"
+
+        <!-- Logo -->
+
+        <com.google.android.material.card.MaterialCardView
+
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Nombre completo"
-            android:inputType="textPersonName"/>
 
-        <EditText
-            android:id="@+id/etEmail"
+            android:layout_margin="16dp"
+
+            app:cardCornerRadius="18dp"
+            app:cardElevation="6dp">
+
+
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:orientation="vertical"
+                android:gravity="center"
+
+                android:padding="24dp">
+
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="12dp"
+
+                    android:text="VeciLink"
+
+                    android:textSize="30sp"
+
+                    android:textStyle="bold"
+
+                    android:textColor="?attr/colorPrimary"/>
+
+
+
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="5dp"
+
+                    android:text="Únete a tu comunidad"
+
+                    android:textSize="14sp"
+
+                    android:textColor="?android:textColorSecondary"/>
+
+
+            </LinearLayout>
+
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+
+
+        <!-- Registro -->
+
+        <com.google.android.material.card.MaterialCardView
+
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Correo electrónico"
-            android:inputType="textEmailAddress"
-            android:layout_marginTop="12dp"/>
 
-        <EditText
-            android:id="@+id/etPassword"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Contraseña"
-            android:inputType="textPassword"
-            android:layout_marginTop="12dp"/>
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
 
-        <EditText
-            android:id="@+id/etPhone"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Teléfono"
-            android:inputType="phone"
-            android:layout_marginTop="12dp"/>
+            app:cardCornerRadius="18dp"
 
-        <EditText
-            android:id="@+id/etDistrict"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Distrito o barrio"
-            android:layout_marginTop="12dp"/>
+            app:cardElevation="8dp">
 
-        <Button
-            android:id="@+id/btnRegister"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Registrarse"
-            android:layout_marginTop="24dp"/>
 
-        <Button
-            android:id="@+id/btnBackLogin"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Volver al Login"
-            android:layout_marginTop="10dp"/>
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:orientation="vertical"
+
+                android:padding="20dp">
+
+
+
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:text="Crear Cuenta"
+
+                    android:textSize="24sp"
+
+                    android:textStyle="bold"
+
+                    android:textColor="?android:textColorPrimary"/>
+
+
+
+                <!-- Nombre -->
+
+                <com.google.android.material.textfield.TextInputLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="20dp"
+
+                    android:hint="Nombre completo"
+
+                    app:boxCornerRadiusTopStart="12dp"
+                    app:boxCornerRadiusTopEnd="12dp"
+                    app:boxCornerRadiusBottomStart="12dp"
+                    app:boxCornerRadiusBottomEnd="12dp">
+
+
+                    <com.google.android.material.textfield.TextInputEditText
+
+                        android:id="@+id/etName"
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:inputType="textPersonName"/>
+
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+
+
+                <!-- Correo -->
+
+                <com.google.android.material.textfield.TextInputLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="12dp"
+
+                    android:hint="Correo electrónico"
+
+                    app:boxCornerRadiusTopStart="12dp"
+                    app:boxCornerRadiusTopEnd="12dp"
+                    app:boxCornerRadiusBottomStart="12dp"
+                    app:boxCornerRadiusBottomEnd="12dp">
+
+
+                    <com.google.android.material.textfield.TextInputEditText
+
+                        android:id="@+id/etEmail"
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:inputType="textEmailAddress"/>
+
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+
+
+
+                <!-- Contraseña -->
+
+                <com.google.android.material.textfield.TextInputLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="12dp"
+
+                    android:hint="Contraseña"
+
+                    app:endIconMode="password_toggle"
+
+                    app:boxCornerRadiusTopStart="12dp"
+                    app:boxCornerRadiusTopEnd="12dp"
+                    app:boxCornerRadiusBottomStart="12dp"
+                    app:boxCornerRadiusBottomEnd="12dp">
+
+
+                    <com.google.android.material.textfield.TextInputEditText
+
+                        android:id="@+id/etPassword"
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:inputType="textPassword"/>
+
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+
+
+
+                <!-- Teléfono -->
+
+                <com.google.android.material.textfield.TextInputLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="12dp"
+
+                    android:hint="Teléfono">
+
+
+                    <com.google.android.material.textfield.TextInputEditText
+
+                        android:id="@+id/etPhone"
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:inputType="phone"/>
+
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+
+
+
+                <!-- Distrito -->
+
+                <com.google.android.material.textfield.TextInputLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="12dp"
+
+                    android:hint="Distrito o barrio">
+
+
+                    <com.google.android.material.textfield.TextInputEditText
+
+                        android:id="@+id/etDistrict"
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+
+
+
+
+                <!-- Registrar -->
+
+                <com.google.android.material.button.MaterialButton
+
+                    android:id="@+id/btnRegister"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="24dp"
+
+                    android:text="➕ Registrarse"
+
+                    app:cornerRadius="12dp"/>
+
+
+
+
+                <!-- Volver -->
+
+                <com.google.android.material.button.MaterialButton
+
+                    android:id="@+id/btnBackLogin"
+
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="12dp"
+
+                    android:text="⬅ Volver al Login"
+
+                    app:cornerRadius="12dp"/>
+
+
+            </LinearLayout>
+
+
+        </com.google.android.material.card.MaterialCardView>
+
 
     </LinearLayout>
+
 
 </ScrollView>
